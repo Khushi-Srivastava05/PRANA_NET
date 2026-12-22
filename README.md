@@ -1,4 +1,4 @@
-# PRANA-NET (SentinelMesh)
+# PRANA-NET 
 
 Real-time environmental monitoring pipeline built for the `ESP32(3).ino` hardware node:
 
