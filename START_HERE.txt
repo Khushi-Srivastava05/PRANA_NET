@@ -1,0 +1,34 @@
+SENTINELMESH QUICK START
+
+1) Backend:
+   cd backend
+   copy .env.example .env
+   python -m venv .venv
+   .\.venv\Scripts\activate
+   pip install -r requirements.txt
+   python -m uvicorn main:app --host 127.0.0.1 --port 8000
+
+2) Frontend in a SECOND terminal:
+   cd frontend
+   npm install
+   npm run dev
+
+3) Open:
+   http://localhost:5173
+
+4) Your ESP32 firmware already publishes every 5 seconds.
+   Backend subscribes to:
+   sentinelmesh/device/PranaNet-Signal_Jammers-ESP32-001/#
+
+5) Backend stores:
+   telemetry -> readings
+   alerts    -> alerts
+   status/heartbeat -> device_status
+
+6) Check backend:
+   http://127.0.0.1:8000/docs
+
+If the dashboard says MQTT OFFLINE:
+- make sure the ESP32 is powered and has Wi-Fi
+- make sure the ESP32 and Python use different MQTT client IDs
+- check the backend terminal for the MQTT reason/error

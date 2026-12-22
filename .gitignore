@@ -1,0 +1,24 @@
+# Python & Virtual Environment (inside backend/)
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets (keeps .env.example, hides your real .env)
+.env
+.env.local
+
+# Local SQLite Database
+*.db
+*.sqlite
+
+# Frontend Dependencies & Build Output
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
